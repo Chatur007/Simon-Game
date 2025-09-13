@@ -65,3 +65,8 @@ function gameLogic(currentLevel){
         gameOver();
     }
 }
+
+$(".Rbtn").click(function(){
+    gameOver();
+    document.location.reload(true);
+})
